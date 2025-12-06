@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\Gym-Fitness-Center-Booking-System\\Gym_FitnessCenter\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E615E912-EFB0-4CCE-9E41-C15EF70C0560}|Service\\Service.csproj|c:\\users\\riada\\onedrive\\masa\u00FCst\u00FC\\gym-fitness-center-booking-system\\gym_fitnesscenter\\service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E615E912-EFB0-4CCE-9E41-C15EF70C0560}|Service\\Service.csproj|solutionrelative:service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD0B525-69E7-43F0-8B91-A4236EA60F19}|Repository\\Repository.csproj|c:\\users\\riada\\onedrive\\masa\u00FCst\u00FC\\gym-fitness-center-booking-system\\gym_fitnesscenter\\repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8BD0B525-69E7-43F0-8B91-A4236EA60F19}|Repository\\Repository.csproj|solutionrelative:repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{03F9D3B0-5122-4CC8-9AFF-AB3E07E28ABD}|Domain\\Domain.csproj|c:\\users\\riada\\onedrive\\masa\u00FCst\u00FC\\gym-fitness-center-booking-system\\gym_fitnesscenter\\domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{03F9D3B0-5122-4CC8-9AFF-AB3E07E28ABD}|Domain\\Domain.csproj|solutionrelative:domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -14,8 +22,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Service",
+              "DocumentMoniker": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\Gym-Fitness-Center-Booking-System\\Gym_FitnessCenter\\Service\\Service.csproj",
+              "RelativeDocumentMoniker": "Service\\Service.csproj",
+              "ToolTip": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\Gym-Fitness-Center-Booking-System\\Gym_FitnessCenter\\Service\\Service.csproj",
+              "RelativeToolTip": "Service\\Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-06T08:03:01.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Repository",
+              "DocumentMoniker": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\Gym-Fitness-Center-Booking-System\\Gym_FitnessCenter\\Repository\\Repository.csproj",
+              "RelativeDocumentMoniker": "Repository\\Repository.csproj",
+              "ToolTip": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\Gym-Fitness-Center-Booking-System\\Gym_FitnessCenter\\Repository\\Repository.csproj",
+              "RelativeToolTip": "Repository\\Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-06T08:01:10.02Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
@@ -26,7 +60,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\Gym-Fitness-Center-Booking-System\\Gym_FitnessCenter\\Domain\\Common\\BaseEntity.cs",
               "RelativeDocumentMoniker": "Domain\\Common\\BaseEntity.cs",
